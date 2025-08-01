@@ -9,12 +9,12 @@ Content-Type: application/json
 
 
 {
-  "ID": 3,
-      "firstName": "tharu",
-      "lastName": "naini",
+  "ID": 5,
+      "firstName": "prathika",
+      "lastName": "racharla",
       "jobTitle": "Software engineer",
       "companyId_ID": 102,
-      "salary": 70000
+      "salary": 70004
 }
 
 
@@ -39,7 +39,7 @@ GET http://localhost:4004/odata/v4/my/employee(ID=3)
 
 ### deleting the data of particular id
 
-DELETE http://localhost:4004/odata/v4/my/employee(ID=3)
+DELETE http://localhost:4004/odata/v4/my/employee(ID=1)
 
 
 ###getting the data after deleting for particular employee ID
@@ -58,11 +58,11 @@ Content-Type: application/json
 
 
 {
-  "firstName": "tharuni",
-      "lastName": "naini",
+  "firstName": "prathika",
+      "lastName": "rach",
       "jobTitle": "Hardware Engineer",
       "companyId_ID": 102,
-      "salary": "70000.00"
+      "salary": "70000.09"
 }
 
 ###getting the data after updating the particular employee ID information
